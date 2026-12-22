@@ -58,9 +58,9 @@ export default function BookingForm() {
           <form onSubmit={submit} noValidate data-testid="booking-form" className="rounded-3xl bg-white p-6 shadow-card sm:p-8">
             <div className="grid gap-5 sm:grid-cols-2">
               {field('Patient Name *', 'name',
-                <input className={cls('name')} placeholder="e.g. Rahim Uddin" value={form.name} onChange={set('name')} autoComplete="name" />)}
+                <input type='text' className={cls('name')} placeholder="e.g. Rahim Uddin" value={form.name} onChange={set('name')} autoComplete="name" />)}
               {field('Phone Number *', 'phone',
-                <input className={cls('phone')} placeholder="01XXXXXXXXX" value={form.phone} onChange={set('phone')} autoComplete="tel" inputMode="tel" />)}
+                <input type='number' className={cls('phone')} placeholder="01XXXXXXXXX" value={form.phone} onChange={set('phone')} autoComplete="tel" inputMode="tel" />)}
               {field('Select Dental Service *', 'service',
                 <select className={cls('service')} value={service} onChange={(e) => { setService(e.target.value); setErrors({ ...errors, service: undefined }); }}>
                   <option value="">— Choose a service —</option>
